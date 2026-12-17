@@ -1,49 +1,99 @@
 ---
 title: "Things I like"
 weight: 3
-toc: true
+toc: false
 ---
-
-A short intro if you want one. Every `##` heading below is a section of this page; `###` is a sub-heading inside a section. Delete the placeholder bullets as you fill each one in.
 
 ## Music
 
-- [Artist or album](https://example.com): why you like it
+- [Woh Tere Mere Ishq Ka](): 
+- [Bright Eyes]():
+- [Aaoge Tum Kabhi]():
+- [Anjali Anjali]():
+- [Nenjukulle]():
+- [Lazarus]():
+- [Ab Kya Ghazal Sunaoon]():
+- [She is My Sin]():
+- [Ranjhanaa]():
+- [Ghar]():
 
 ## Books
 
-- [Title](https://example.com): why you like it
+- [Lying by Sam Harris]():
+- [Animal Liberation by Peter Singer]():
+- [A Lover's Discourse by Ronald Barthes]():
+- [The Experience of God by David Bentley Hart]():
+- [Logicomix: An Epic Search for Truth]():
 
-## Videos
+## YT Channels
 
-- [Title](https://example.com): why you like it
+- [3 Blue 1 Brown]():
+- [Computerphile]():
+- [Numberphile]():
+- [Dirac](): AI generated maths explainers
+- [Earthling Ed]():
+- [Jack Symes]():
+- [Spencer Greenberg]():
+- [Tom Scott]():
+- [Aswath Damodaran]():
+- [ThePowderPuffGirl]():
+- [8000Hours]():
 
 ## Podcasts
 
-- [Title](https://example.com): why you like it
+- [Dwarkesh Patel Podcast]():
+- [Making Sense with Sam Harris]():
+- [Within Reason by Alex O Connor]():
+- [Clearer Thinking with Spencer Greenberg]():
+- [Good Conversations Project by Michael Nielsen]():
 
 ## Blogs
 
-- [Name](https://example.com): why you like it
+- [Don't Worry About the Vase by Zvi Mowshowitz]():
+- [Scott Aaronson's Blog]():
+- [Bentham's Bulldog by Mathew Adelstein]():
+- [The Quote Tweet]():
+- [Critical Mass by Matthijs Maas]():
+- [Noahpinion by Noah Smith]():
+- [Astral Codex Ten by Scott Alexander]():
+- [Hyperdimensional by Dean Ball]():
+- [Defending Feminism Newsletter]():
+
 
 ## People
 
-- Name: why you like their work
+- [Dario Amodei]():
+- [Sam Harris]():
+- [Peter Singer]():
+- [Bryan Kaplan]():
+- [Michael Nielsen]():
+- [Eliezer Yudkowsky]():
+- [Timothy Gowers]():
+- [Tyler Cowen]():
 
 ## Websites / Forums
 
-- [Name](https://example.com): why you like it
+- [Less Wrong Forum](https://lesswrong.com):
+- [Effective Altruism Forum](https://forum.effectivealtruism.org):
+- [Marginal Revolution](https://marginalrevolution.com):
 
 ## Places
 
 ### At IITM
 
-- Place: why you like it
+- Bridge at the entrance of MC Watsa Stadium when coming from Delhi Avenue
+- MC Watsa open gym section
+- Fish Pond in front of KCB (previously NAC 1)
+- NAC 2 lawns at night
 
 ### Near my place
 
-- Place: why you like it
+- Shri Chintaharan Mandir: for sitting at the yamuna bank and yapping with friends
+- Shri Dauji Maharaj Temple, first floor walkway: works only in summers
 
 ### Chennai
 
-- Place: why you like it
+- Kovalam Beach: 25 kms outside chennai on the way to Mahabalipuram
+- Besant Nagar Beach: Very close to IITM, relatively better than Marina
+- Rajdhani in Phoenix: Nice food
+- The Viridian Plate: Vegan food, cozy place, close by IITM

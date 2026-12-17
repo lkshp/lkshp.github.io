@@ -4,7 +4,7 @@ linkTitle: "Links"
 weight: 5
 ---
 
-- GitHub: [your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://www.linkedin.com/in/your-profile)
-- Signal: your-username.00
-- Email: you@example.com
+- GitHub: [lkshp](https://github.com/lkshp)
+- LinkedIn: [Lokesh Parihar](https://www.linkedin.com/in/lokesh-parihar/)
+- Signal: lkshp.01
+- Email: newsletters.unloaded528@passinbox.com (pseudo email)
