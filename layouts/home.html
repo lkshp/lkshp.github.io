@@ -1,0 +1,18 @@
+{{ define "main" }}
+<article>
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+  </header>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+
+  {{ $dated := where (where site.RegularPages "Section" "writings") "Date" "gt" (time.AsTime "2000-01-01") }}
+  {{ with first 8 $dated.ByDate.Reverse }}
+  <h2 class="recent-heading">Recently</h2>
+  <ul class="posts">
+    {{ range . }}{{ partial "post-entry.html" . }}{{ end }}
+  </ul>
+  {{ end }}
+</article>
+{{ end }}

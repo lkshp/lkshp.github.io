@@ -1,0 +1,37 @@
+{{ define "main" }}
+<article>
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+  </header>
+
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+
+  {{ with .Sections }}
+  <ul class="entries sections">
+    {{ range .ByWeight }}
+    <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ with .Description }}<span class="muted"> — {{ . }}</span>{{ end }}</li>
+    {{ end }}
+  </ul>
+  {{ end }}
+
+  {{ $pager := .Paginate .RegularPages }}
+  {{ with $pager.Pages }}
+  <ul class="entries">
+    {{ range . }}
+    <li>
+      <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+      {{ if not .Date.IsZero }}<time class="muted" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>{{ end }}
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+
+  {{ if gt $pager.TotalPages 1 }}
+  <nav class="pager" aria-label="Pagination">
+    {{ if $pager.HasPrev }}<a href="{{ $pager.Prev.URL }}">← Newer</a>{{ end }}
+    <span class="muted">Page {{ $pager.PageNumber }} of {{ $pager.TotalPages }}</span>
+    {{ if $pager.HasNext }}<a href="{{ $pager.Next.URL }}">Older →</a>{{ end }}
+  </nav>
+  {{ end }}
+</article>
+{{ end }}

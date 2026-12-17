@@ -1,0 +1,14 @@
+{{- /*
+  Renders $...$ / $$...$$ (and \( \) / \[ \]) with KaTeX at build time.
+  Inner text is escaped properly, so things like $a<b$ are safe.
+  A formula KaTeX can't parse stops the build and names the page, so typos can't go live silently.
+*/ -}}
+{{- $opts := dict "output" "htmlAndMathml" "displayMode" (eq .Type "block") -}}
+{{- with try (transform.ToMath .Inner $opts) -}}
+  {{- with .Err -}}
+    {{- errorf "Math error in %s: %s" $.Page.Path . -}}
+  {{- else -}}
+    {{- $.Page.Store.Set "hasMath" true -}}
+    {{- .Value -}}
+  {{- end -}}
+{{- end -}}

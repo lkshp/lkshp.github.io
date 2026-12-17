@@ -1,0 +1,5 @@
+{{- /* One post in a list: its title and, if the front matter has one, its subtitle. Nothing else. */ -}}
+<li>
+  <a class="post-title" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+  {{ with .Params.subtitle }}<span class="post-subtitle">{{ . }}</span>{{ end }}
+</li>

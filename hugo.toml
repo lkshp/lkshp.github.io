@@ -1,0 +1,33 @@
+# --- Site settings -----------------------------------------------------------
+# baseURL only matters for local builds; the GitHub Actions workflow overrides it
+# with the real address at deploy time, so you don't need to edit it.
+baseURL = "/"
+locale = "en"
+title = "Your Name"            # <- shown top-left on every page
+disableKinds = ["taxonomy", "term"]   # no /tags/ or /categories/ pages; sections are your categories
+timeZone = "Asia/Kolkata"      # date-only front matter (date: 2026-10-12) is read in this zone
+
+# Number of posts per page on the Writings list
+[pagination]
+  pagerSize = 30
+
+[params]
+  author = "Your Name"
+  description = "Everything I want to make public, in one place."
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true              # allows raw HTML (e.g. <iframe>) inside your markdown
+  [markup.goldmark.extensions.passthrough]
+    enable = true              # hands $...$ and $$...$$ to layouts/_markup/render-passthrough.html (KaTeX, at build time)
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block = [['\[', '\]'], ['$$', '$$']]
+      inline = [['\(', '\)'], ['$', '$']]
+  [markup.highlight]
+    noClasses = false          # use CSS classes (assets/css/syntax-*.css) so code follows light/dark mode
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[privacy.youtube]
+  privacyEnhanced = true       # {{< youtube >}} uses youtube-nocookie.com

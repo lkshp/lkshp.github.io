@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article>
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+  </header>
+
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+
+  {{- /* One flat list, newest first. Recursive, so a post is listed even if you filed it in a subfolder. */ -}}
+  {{ $pager := .Paginate .RegularPagesRecursive }}
+  {{ with $pager.Pages }}
+  <ul class="posts">
+    {{ range . }}{{ partial "post-entry.html" . }}{{ end }}
+  </ul>
+  {{ end }}
+
+  {{ if gt $pager.TotalPages 1 }}
+  <nav class="pager" aria-label="Pagination">
+    {{ if $pager.HasPrev }}<a href="{{ $pager.Prev.URL }}">← Newer</a>{{ end }}
+    <span class="muted">Page {{ $pager.PageNumber }} of {{ $pager.TotalPages }}</span>
+    {{ if $pager.HasNext }}<a href="{{ $pager.Next.URL }}">Older →</a>{{ end }}
+  </nav>
+  {{ end }}
+</article>
+{{ end }}

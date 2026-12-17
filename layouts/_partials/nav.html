@@ -1,0 +1,22 @@
+{{- /*
+  Header tabs: top-level sections and top-level pages only, ordered by `weight`.
+  Sub-sections (Writings → Politics, Projects → Maths Notes, ...) are not tabs;
+  each parent section's own page lists them.
+*/ -}}
+{{- $page := . -}}
+{{- $home := site.Home -}}
+{{- $top := $home.Sections | union $home.RegularPages -}}
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-title" href="{{ $home.RelPermalink }}">{{ site.Title }}</a>
+    <nav aria-label="Main">
+      <ul class="tabs">
+        {{- range $top.ByWeight }}
+        {{- $active := or (.Eq $page) ($page.IsDescendant .) }}
+        <li><a href="{{ .RelPermalink }}"{{ if $active }} class="active" aria-current="page"{{ end }}>{{ .LinkTitle }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+  </div>
+</header>

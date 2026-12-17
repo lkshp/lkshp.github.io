@@ -1,0 +1,11 @@
+# Hugo build output and caches
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Private drafts: keep anything unfinished in this folder if it lives inside the repo.
+# (Front matter `draft: true` only hides a page from the site; the file is still
+# public in a public repo. This ignore rule keeps it out of git entirely.)
+/drafts/
+
+.DS_Store
