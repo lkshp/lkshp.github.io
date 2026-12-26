@@ -77,6 +77,37 @@ toc: false
 - [Effective Altruism Forum](https://forum.effectivealtruism.org):
 - [Marginal Revolution](https://marginalrevolution.com):
 
+## Essays
+
+- Three Hunderd Ramayanas by AK Ramanujan 
+- On Friendship by Cicero
+- The Gita of J Rober Oppenheimer by James Hijiya
+- The Ones Who Walk Away from Omelas by Ursula K Le Guin
+- 
+
+## Blogposts
+
+- Categories were made for men, men were not made for categories
+- The control group is out of control
+- Meditations on Moloch
+- 12 virtues of rationality
+- Taxoplasma of rage
+- Beware the man of one study
+- The fallacy of grey
+- Make anticipated beliefs pay rent
+- BB on animal suffering
+- Tetlock and Taliban by Richard Hanania
+- 
+
+## Papers
+
+- Famine, Affluence, and Morality by Peter Singer
+- Debunking the Idyllic view of Natural Processes by Oscar Horta
+- Zoophilia is Morally Permissible by Fira Bensto?
+- Attention is all you need by Vashvani et al
+
+- 
+
 ## Places
 
 ### At IITM
