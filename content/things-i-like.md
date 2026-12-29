@@ -4,6 +4,8 @@ weight: 3
 toc: false
 ---
 
+> Website still under maintenance. Expect more content/fixes soon.
+
 ## Music
 
 - [Woh Tere Mere Ishq Ka](): 
@@ -24,6 +26,19 @@ toc: false
 - [A Lover's Discourse by Ronald Barthes]():
 - [The Experience of God by David Bentley Hart]():
 - [Logicomix: An Epic Search for Truth]():
+
+## Blogs
+
+- [Don't Worry About the Vase by Zvi Mowshowitz]():
+- [Astral Codex Ten by Scott Alexander]():
+- [Scott Aaronson's Blog]():
+- [Bentham's Bulldog by Mathew Adelstein]():
+- [The Quote Tweet]():
+- [Critical Mass by Matthijs Maas]():
+- [Noahpinion by Noah Smith]():
+- [Amanda Askell's Blog]():
+- [Hyperdimensional by Dean Ball]():
+- [Defending Feminism Newsletter]():
 
 ## YT Channels
 
@@ -47,26 +62,14 @@ toc: false
 - [Clearer Thinking with Spencer Greenberg]():
 - [Good Conversations Project by Michael Nielsen]():
 
-## Blogs
-
-- [Don't Worry About the Vase by Zvi Mowshowitz]():
-- [Scott Aaronson's Blog]():
-- [Bentham's Bulldog by Mathew Adelstein]():
-- [The Quote Tweet]():
-- [Critical Mass by Matthijs Maas]():
-- [Noahpinion by Noah Smith]():
-- [Astral Codex Ten by Scott Alexander]():
-- [Hyperdimensional by Dean Ball]():
-- [Defending Feminism Newsletter]():
-
-
 ## People
 
+- [Michael Nielsen]():
+- [Chris Olah]():
 - [Dario Amodei]():
 - [Sam Harris]():
 - [Peter Singer]():
 - [Bryan Kaplan]():
-- [Michael Nielsen]():
 - [Eliezer Yudkowsky]():
 - [Timothy Gowers]():
 - [Tyler Cowen]():
@@ -97,7 +100,7 @@ toc: false
 - Make anticipated beliefs pay rent
 - BB on animal suffering
 - Tetlock and Taliban by Richard Hanania
-- 
+- Vegerarianism, Abortion, and Moral Empathy by Amanda Askell
 
 ## Papers
 
@@ -105,8 +108,6 @@ toc: false
 - Debunking the Idyllic view of Natural Processes by Oscar Horta
 - Zoophilia is Morally Permissible by Fira Bensto?
 - Attention is all you need by Vashvani et al
-
-- 
 
 ## Places
 

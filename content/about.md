@@ -3,7 +3,15 @@ title: "About"
 weight: 1
 ---
 
-I'm Lokesh, a final year dual degree student at IIT Madras. I'm interested in mathematics, moral philosophy, rationality, culture and having fun. 
+I'm Lokesh. I'm studying Quantitative Finance at IIT Madras, and I'm interested in mathematics, moral philosophy, rationality, culture, listening music, and having fun with friends. 
+
+> Website under maintenance. Lot more content coming online, soon.
 
 
-Please email me at newsletters.unloaded528@passinbox.com (pseudo email) for suggestions/feedback/bugs. Thanks.
+Please contact below for suggestions/feedback/bugs. Thanks. 
+
+## Contact Info
+- GitHub: [lkshp](https://github.com/lkshp)
+- LinkedIn: [Lokesh Parihar](https://www.linkedin.com/in/lokesh-parihar/)
+- Signal: lkshp.01
+- Email: newsletters.unloaded528@passinbox.com (pseudo email)
