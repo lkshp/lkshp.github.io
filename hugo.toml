@@ -24,7 +24,7 @@ timeZone = "Asia/Kolkata"      # date-only front matter (date: 2026-10-12) is re
       block = [['\[', '\]'], ['$$', '$$']]
       inline = [['\(', '\)'], ['$', '$']]
   [markup.highlight]
-    noClasses = false          # use CSS classes (assets/css/syntax-*.css) so code follows light/dark mode
+    noClasses = false          # use CSS classes (assets/css/syntax-light.css, dark/syntax.css) so code follows the theme
   [markup.tableOfContents]
     startLevel = 2
     endLevel = 3

@@ -1,5 +1,6 @@
-/* Plain CSS, no framework. Colours live in the variables below: change them here. */
+/* Plain CSS, no framework. Light colours live in the variables below; dark ones are in dark/colors.css. */
 :root {
+  color-scheme: light;
   --bg: #fdfdfc;
   --fg: #1f2328;
   --muted: #6a7078;
@@ -10,17 +11,6 @@
   /* Same font stack as tennyson.org: no web font, each device uses its own system font */
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #14161a;
-    --fg: #e4e6e9;
-    --muted: #98a0aa;
-    --accent: #6cb2ff;
-    --border: #2a2e35;
-    --rule: #3d444d;
-    --code-bg: #1d2026;
-  }
 }
 
 * { box-sizing: border-box; }
@@ -42,6 +32,11 @@ main.wrap { padding-top: 1.5rem; padding-bottom: 3rem; min-height: 60vh; }
 /* The line under the tabs lives inside .wrap, so it is exactly as wide as the content and heading underlines */
 .site-header .wrap::after { content: ""; display: block; margin-top: 0.5rem; border-bottom: 1px solid var(--rule); }
 .site-title { font-weight: 700; font-size: 1.15rem; color: var(--fg); text-decoration: none; }
+.site-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.theme-toggle { flex: none; margin-right: -0.4rem; padding: 0.4rem; border: 0; border-radius: 6px; background: none; color: var(--muted); cursor: pointer; }
+.theme-toggle:hover { color: var(--fg); }
+.theme-toggle svg { display: block; width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle .sun { display: none; }
 .tabs { list-style: none; margin: 0.5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.2rem 1.1rem; }
 .tabs a { color: var(--muted); text-decoration: none; padding: 0.15rem 0; border-bottom: 2px solid transparent; }
 .tabs a:hover { color: var(--fg); }

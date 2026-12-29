@@ -7,6 +7,34 @@
 {{ $css := resources.Match "css/*.css" | resources.Concat "css/bundle.css" | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 
+{{/* Dark theme: follows the device unless the visitor used the toggle (nav.html). Their choice is kept
+     in localStorage. This runs before the page is drawn, so there is no flash of the wrong theme. */}}
+{{ $dark := resources.Match "css/dark/*.css" | resources.Concat "css/dark.css" | resources.Minify | resources.Fingerprint }}
+<link rel="stylesheet" id="dark-css" href="{{ $dark.RelPermalink }}" media="(prefers-color-scheme: dark)">
+<script>
+  (function () {
+    var sheet = document.getElementById("dark-css");
+    var device = matchMedia("(prefers-color-scheme: dark)");
+    function saved() { try { return localStorage.getItem("theme"); } catch (e) { return null; } }
+    function apply(theme) {
+      sheet.media = theme === "dark" ? "all" : theme === "light" ? "not all" : device.media;
+    }
+    window.toggleTheme = function () {
+      var next = matchMedia(sheet.media).matches ? "light" : "dark";
+      var followDevice = next === (device.matches ? "dark" : "light");
+      try {
+        if (followDevice) localStorage.removeItem("theme");
+        else localStorage.setItem("theme", next);
+      } catch (e) {}
+      apply(followDevice ? null : next);
+    };
+    apply(saved());
+    /* Keep other open tabs, and pages reached with the back button, in step */
+    addEventListener("storage", function () { apply(saved()); });
+    addEventListener("pageshow", function (e) { if (e.persisted) apply(saved()); });
+  })();
+</script>
+
 {{/* Math is rendered at build time (layouts/_markup/render-passthrough.html). Only the KaTeX
      stylesheet is needed in the browser, and only on pages that actually contain math. */}}
 {{ $_ := .Content }}{{/* render the page body now, so the math hook has run before we check its flag */}}

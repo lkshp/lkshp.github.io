@@ -1,0 +1,16 @@
+/* Dark theme. Everything in this folder is its own stylesheet, applied when the device is in
+   dark mode or the visitor picks dark with the toggle (see layouts/_partials/head.html). */
+:root {
+  color-scheme: dark;
+  --bg: #14161a;
+  --fg: #e4e6e9;
+  --muted: #98a0aa;
+  --accent: #6cb2ff;
+  --border: #2a2e35;
+  --rule: #3d444d;
+  --code-bg: #1d2026;
+}
+
+/* The toggle shows the theme you would switch to */
+.theme-toggle .moon { display: none; }
+.theme-toggle .sun { display: block; }
