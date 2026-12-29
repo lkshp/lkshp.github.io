@@ -3,7 +3,7 @@
 # with the real address at deploy time, so you don't need to edit it.
 baseURL = "/"
 locale = "en"
-title = "Your Name"            # <- shown top-left on every page
+title = "Lokesh Parihar"            # <- shown top-left on every page
 disableKinds = ["taxonomy", "term"]   # no /tags/ or /categories/ pages; sections are your categories
 timeZone = "Asia/Kolkata"      # date-only front matter (date: 2026-10-12) is read in this zone
 
@@ -12,7 +12,7 @@ timeZone = "Asia/Kolkata"      # date-only front matter (date: 2026-10-12) is re
   pagerSize = 30
 
 [params]
-  author = "Your Name"
+  author = "Lokesh Parihar"
   description = "Everything I want to make public, in one place."
 
 [markup]
