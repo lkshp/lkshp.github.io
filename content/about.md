@@ -16,3 +16,4 @@ Please contact below for suggestions/feedback/bugs. Thanks.
 - Signal: lkshp.01
 - Email: newsletters.unloaded528@passinbox.com (pseudo email)
 - Spotify: [paradox](https://open.spotify.com/user/31xw6lzxqhl53syrofizhgrqaxou?si=1bebc1689a6b4f72)
+- Substack: [paradox](https://substack.com/@paradoxicasm)
