@@ -9,15 +9,15 @@ toc: false
 ## Music
 
 - [Woh Tere Mere Ishq Ka](https://www.youtube.com/watch?v=cZoSKQPKEww): 
-- [Bright Eyes](https://www.youtube.com/watch?v=Ui3jSFrlplw):
+- [Bright Eyes](https://www.youtube.com/watch?v=xNzPqFYcuKY):
 - [Aaoge Tum Kabhi](https://www.youtube.com/watch?v=i96UO8-GFvw):
-- [Anjali Anjali](https://www.youtube.com/watch?v=rfmNAXEJbDE):
+- [Anjali Anjali](https://open.spotify.com/track/2VgcS8N95fTatofAD9tQqr?si=c16a0c7060314e58):
 - [Nenjukulle](https://www.youtube.com/watch?v=XYZwp-WAg6I):
 - [Lazarus](https://www.youtube.com/watch?v=y-JqH1M4Ya8):
 - [Ab Kya Ghazal Sunaoon](https://www.youtube.com/watch?v=TyxkiBRrGQI):
-- [She is My Sin](https://www.youtube.com/watch?v=MSsTS6c8KOU):
+- [She is My Sin](https://www.youtube.com/watch?v=3EKgcVSX4ss):
 - [Raanjhanaa](https://www.youtube.com/watch?v=toEGnF5fZyg):
-- [Ghar](https://www.youtube.com/watch?v=zVrQUkBmSOc):
+- [Ghar](https://www.youtube.com/watch?v=e44meSqTkH0):
 
 ## Books
 
